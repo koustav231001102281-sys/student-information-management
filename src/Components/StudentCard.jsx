@@ -1,21 +1,13 @@
 function StudentCard({ student }) {
   return (
     <div className="student-card">
-      <img
-        src={student.photo}
-        alt={student.name}
-        className="student-photo"
-      />
+      <img src={student.photo} alt={student.name} />
 
       <h2>{student.name}</h2>
-
-      <p><strong>Roll Number:</strong> {student.roll}</p>
-      <p><strong>Department:</strong> {student.department}</p>
-      <p><strong>Semester:</strong> {student.semester}</p>
-
-      <div className="cgpa">
-        CGPA: {student.cgpa.toFixed(2)}
-      </div>
+      <p>Roll: {student.roll}</p>
+      <p>Department: {student.department}</p>
+      <p>Semester: {student.semester}</p>
+      <p>CGPA: {student.cgpa}</p>
     </div>
   );
 }

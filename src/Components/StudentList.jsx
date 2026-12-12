@@ -3,14 +3,13 @@ import StudentCard from "./StudentCard";
 function StudentList({ students, onSort, sortOrder }) {
   return (
     <section className="student-section">
-
       <div className="section-heading">
         <h2>Our Students</h2>
 
         <button onClick={onSort}>
           {sortOrder === "desc"
-            ? "Sort CGPA: Low to High"
-            : "Sort CGPA: High to Low"}
+            ? "Low to High"
+            : "High to Low"}
         </button>
       </div>
 
@@ -22,7 +21,6 @@ function StudentList({ students, onSort, sortOrder }) {
           />
         ))}
       </div>
-
     </section>
   );
 }
